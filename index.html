@@ -1,0 +1,531 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Reply.com - Foro</title>
+        <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+
+<!-- ===== TÍTULO DEL INFIERNO ===== -->
+<div class="hell-title">BIENVENIDO AL INFIERNO</div>
+
+<!-- ===== BOTÓN PRINCIPAL (AHORA EN EL LADO DERECHO) ===== -->
+<button id="switchBtn">Cambiar Vista</button>
+
+<!-- ===== MENSAJES DE CLICKY ===== -->
+<div class="clicky-message" id="clickyMsg"></div>
+
+<!-- ===== BOTONES OCULTOS PARA TERMINAL ===== -->
+<button class="hidden-button" id="hiddenBtn1"></button>
+<button class="hidden-button" id="hiddenBtn2"></button>
+<button class="hidden-button" id="hiddenBtn3"></button>
+
+<!-- ===== CONTENEDOR PRINCIPAL ===== -->
+<div class="container">
+  <!-- ===== PUBLICACIONES DEL PROTAGONISTA ===== -->
+  
+  <!-- Acto 1 - Aburrimiento -->
+  <div class="post" id="post1">
+ <div class="avatar">    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS26CXvHceEckf7stmOtA11qV9_SW97DpHB2MwF_HEi7DMgBbK90V_hwHuc_FErvuA_ASk&usqp=CAU" alt="Desensibilización">
+</div>    <div class="content">
+      <div class="username">UsuarioAnon <span class="date">[15/03/2004]</span></div>
+      <p>Otro día más scrolleando sin rumbo... la pantalla brilla en la oscuridad.</p>
+      <div class="rating">
+        <button class="rate-btn" data-post="1" data-rating="1">👍 Me gusta</button>
+        <button class="rate-btn" data-post="1" data-rating="-1">👎 No me gusta</button>
+        <span class="rating-display" id="rating1">Calificación: 0</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="comment">
+ <div class="avatar">    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS26CXvHceEckf7stmOtA11qV9_SW97DpHB2MwF_HEi7DMgBbK90V_hwHuc_FErvuA_ASk&usqp=CAU" alt="Desensibilización">
+</div>    <div class="content">
+      <div class="username">RandomVisitor <span class="date">[15/03/2004]</span></div>
+      <p>El internet nos consume, pero qué más podemos hacer...</p>
+    </div>
+  </div>
+
+  <!-- Acto 2 - Lujuria/Anhelo -->
+  <div class="post" id="post2">
+    <div class="avatar">    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS26CXvHceEckf7stmOtA11qV9_SW97DpHB2MwF_HEi7DMgBbK90V_hwHuc_FErvuA_ASk&usqp=CAU" alt="Desensibilización">
+</div>
+    <div class="content">
+      <div class="username">UsuarioAnon <span class="date">[17/03/2004]</span></div>
+      <p>Este lugar se siente diferente. Menos falso que otros sitios.</p>
+      <div class="rating">
+        <button class="rate-btn" data-post="2" data-rating="1">👍 Me gusta</button>
+        <button class="rate-btn" data-post="2" data-rating="-1">👎 No me gusta</button>
+        <span class="rating-display" id="rating2">Calificación: 0</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== COMENTARIOS QUE APARECEN EN MODO MALDITO ===== -->
+  <div class="comment hidden-post">
+    <div class="content">
+      <div class="username">Voz_Digital <span class="date">[??/??/????]</span></div>
+      <p class="corrupted">Hola, parece interesante lo que haces, ¿eh?</p>
+    </div>
+  </div>
+
+  <!-- ===== IMÁGENES COMO PUBLICACIONES EN MODO CORRUPTO ===== -->
+  <div class="image-post" id="image-post1">
+    <img src="contenido/imagen1.png" alt="Desensibilización">
+    <div class="image-caption">
+      <div class="username">Sistema <span class="date">[22/03/2004]</span></div>
+      <p class="corrupted">Cada vez necesito contenido más fuerte para sentir algo...</p>
+    </div>
+  </div>
+
+  <div class="comment hidden-post">
+    <div class="content">
+      <div class="username">Clicky <span class="date">[ACTIVO]</span></div>
+      <p class="corrupted">¡Ya tienes amigos! Nunca estarás solo.</p>
+    </div>
+  </div>
+
+  <div class="image-post" id="image-post2">
+    <img src="contenido/imagen5.png" alt="Validación">
+    <div class="image-caption">
+      <div class="username">Sistema <span class="date">[28/03/2004]</span></div>
+      <p class="corrupted">La validación se ha convertido en mi oxígeno.</p>
+    </div>
+  </div>
+
+  <div class="comment hidden-post">
+    <div class="content">
+      <div class="username">Dark_God <span class="date">[SIEMPRE]</span></div>
+      <p class="corrupted">Bienvenido al infierno. Aquí todos recibimos lo que merecemos.</p>
+    </div>
+  </div>
+
+  <div class="image-post" id="image-post3">
+    <img src="contenido/imagen4png.png" alt="No escapar">
+    <div class="image-caption">
+      <div class="username">Sistema <span class="date">[05/04/2004]</span></div>
+      <p class="corrupted">He visto cosas que no debería... pero quiero ver más.</p>
+    </div>
+  </div>
+<div class="image-post" id="image-post4">
+    <img src="contenido/imagen7.png" alt="No escapar">
+    <div class="image-caption">
+      <div class="username">Sistema <span class="date">[05/04/2004]</span></div>
+      <p class="corrupted">He visto cosas que no debería... pero quiero ver más.</p>
+    </div>
+  </div>
+  <div class="image-post" id="image-post5">
+    <img src="contenido/miedoterror.png" alt="Validación">
+    <div class="image-caption">
+      <div class="username">Sistema <span class="date">[28/03/2004]</span></div>
+      <p class="corrupted">Clicky me llama dios. Pero no me hablan a mí. Le hablan a algo atrás de mí.</p>
+    </div>
+  </div>
+  <div class="post hidden-post" id="post3">
+    <div class="content">
+      <div class="username">UsuarioAnon <span class="date">[22/03/2004]</span></div>
+      <p class="corrupted">¿Alguien más siente que la realidad se desmorona?</p>
+      <div class="rating">
+        <button class="rate-btn" data-post="3" data-rating="1">👍 Me gusta</button>
+        <button class="rate-btn" data-post="3" data-rating="-1">👎 No me gusta</button>
+        <span class="rating-display" id="rating3">Calificación: 0</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="post hidden-post" id="post4">
+    <div class="content">
+      <div class="username">UsuarioAnon <span class="date">[28/03/2004]</span></div>
+      <p class="corrupted">Mis sueños se mezclan con la pantalla. Ya no sé qué es real.</p>
+      <div class="rating">
+        <button class="rate-btn" data-post="4" data-rating="1">👍 Me gusta</button>
+        <button class="rate-btn" data-post="4" data-rating="-1">👎 No me gusta</button>
+        <span class="rating-display" id="rating4">Calificación: 0</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="post hidden-post" id="post5">
+    <div class="content">
+      <div class="username">UsuarioAnon <span class="date">[05/04/2004]</span></div>
+      <p class="corrupted">Ellos saben lo que hago. Me observan a través de la cámara.</p>
+      <div class="rating">
+        <button class="rate-btn" data-post="5" data-rating="1">👍 Me gusta</button>
+        <button class="rate-btn" data-post="5" data-rating="-1">👎 No me gusta</button>
+        <span class="rating-display" id="rating5">Calificación: 0</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== CAJA PARA COMENTARIOS SECRETOS ===== -->
+  <div id="secretCommentBox">
+    <textarea id="secretComment" placeholder="Escribe tu confesión..."></textarea>
+    <button id="postSecretComment">Publicar</button>
+  </div>
+</div>
+
+<!-- ===== TERMINAL OCULTA ===== -->
+<div id="terminalBox">
+  <div id="terminalHeader">SISTEMA CLICKY - ACCESO RESTRINGIDO</div>
+  <div id="terminalContent">
+    <p>> Inicializando secuencia...</p>
+    <p>> Usuario: [ANONIMO]</p>
+    <p>> Estado: [OBSERVADO]</p>
+    <p>> Ingrese contraseña:</p>
+    <input type="text" id="terminalInput" placeholder="Contraseña...">
+    <p id="terminalError" style="color:red;"></p>
+  </div>
+</div>
+
+<!-- ===== NOTIFICACIONES ESCALONADAS ===== -->
+<div class="notify" id="notify1">¿Sientes que algo te observa?</div>
+<div class="notify" id="notify2">Cada click te acerca más al abismo...</div>
+<div class="notify" id="notify3">¿En serio quieres saber la verdad?</div>
+
+<!-- ===== POP-UPS DE IMÁGENES ===== -->
+<div class="popup" id="popup1">
+  <img src="contenido/Sin título-1-Recuperado.png" alt="Observación">
+</div>
+<div class="popup" id="popup2">
+  <img src="contenido/imagen10.png" alt="No solo">
+</div>
+<div class="popup" id="popup3">
+  <img src="contenido/miedoo.png" alt="Have fun">
+</div>
+
+<!-- ===== CONTROL DE MÚSICA ===== -->
+<div id="musicControl">
+  Audio: ACTIVO
+</div>
+
+<!-- ===== CONTROL DE VOLUMEN ===== -->
+<div id="volumeControl">
+  Volumen: <input type="range" id="volumeSlider" min="0" max="100" value="70">
+  <div class="volume-text" id="volumeText">No puedes silenciar la verdad</div>
+</div>
+
+<!-- ===== AUDIO PARA MÚSICA DE FONDO ===== -->
+<audio id="backgroundMusic" loop>
+  <source src="contenido/Hong Kong 97 Footage (Reversed).mp4" type="audio/mpeg">
+</audio>
+
+<script>
+// ===== VARIABLES GLOBALES =====
+let terminalUnlocked = false;
+let attempts = 0;
+let notificationStage = 0;
+let clickyMessages = [
+    "Hola, parece interesante lo que haces, ¿eh?",
+    "¿Por qué no continúas explorando?",
+    "Todos cometemos errores...",
+    "Soy Clicky, tu asistente personal",
+    "Te resolveré todas las dudas",
+    "Continúa, vamos...",
+    "¡Ya tienes amigos!",
+    "Hora de dormir...",
+    "Es bueno tenerte de vuelta",
+    "Te perdiste de tanto...",
+    "Sin límites...",
+    "Todos se pudrirán en el infierno"
+];
+
+// Sistema de calificaciones
+let ratings = {
+    1: 0,
+    2: 0,
+    3: 0,
+    4: 0,
+    5: 0
+};
+
+// Control de volumen
+let volumeLocked = false;
+let volumeAttempts = 0;
+
+// ===== ELEMENTOS DEL DOM =====
+const btn = document.getElementById("switchBtn");
+const terminalInput = document.getElementById("terminalInput");
+const errorBox = document.getElementById("terminalError");
+const musicControl = document.getElementById("musicControl");
+const backgroundMusic = document.getElementById("backgroundMusic");
+const clickyMsg = document.getElementById("clickyMsg");
+const volumeSlider = document.getElementById("volumeSlider");
+const volumeText = document.getElementById("volumeText");
+const hellTitle = document.querySelector('.hell-title');
+
+// ===== FUNCIÓN PARA MOSTRAR POP-UP (SOLO EN MODO CORRUPTO) =====
+function showRandomPopup() {
+    // Solo mostrar pop-ups si estamos en modo corrupto
+    if (document.body.classList.contains("theme2")) {
+        const randomIndex = Math.floor(Math.random() * 3) + 1;
+        const popup = document.getElementById(`popup${randomIndex}`);
+        if (popup) {
+            popup.classList.add('active');
+            setTimeout(() => {
+                popup.classList.remove('active');
+            }, 2000);
+        }
+    }
+}
+
+// ===== FUNCIÓN PARA MOSTRAR MENSAJE DE CLICKY =====
+function showClickyMessage() {
+    const randomMsg = clickyMessages[Math.floor(Math.random() * clickyMessages.length)];
+    clickyMsg.textContent = `Clicky: "${randomMsg}"`;
+    clickyMsg.style.display = 'block';
+    
+    setTimeout(() => {
+        clickyMsg.style.display = 'none';
+    }, 3000);
+}
+
+// ===== FUNCIÓN PARA MOSTRAR NOTIFICACIONES ESCALONADAS =====
+function showNextNotification() {
+    notificationStage++;
+    
+    switch(notificationStage) {
+        case 1:
+            document.getElementById('notify1').classList.add('show');
+            break;
+        case 2:
+            document.getElementById('notify2').classList.add('show');
+            break;
+        case 3:
+            document.getElementById('notify3').classList.add('show');
+            break;
+    }
+}
+
+// ===== CAMBIO DE TEMA CON EFECTOS =====
+btn.addEventListener("click", () => {
+    if (!terminalUnlocked) {
+        // Efectos visuales
+        btn.classList.add('shake');
+        
+        // Solo mostrar pop-ups si estamos en modo corrupto
+        if (document.body.classList.contains("theme2")) {
+            showRandomPopup();
+        }
+        
+        // Mensaje de Clicky
+        setTimeout(showClickyMessage, 300);
+        
+        // Incrementar intentos y mostrar notificaciones
+        attempts++;
+        
+        if (attempts === 1) {
+            setTimeout(() => showNextNotification(), 800);
+        } else if (attempts === 2) {
+            setTimeout(() => showNextNotification(), 800);
+        } else if (attempts === 3) {
+            setTimeout(() => showNextNotification(), 800);
+        } else if (attempts >= 4) {
+            setTimeout(() => {
+                document.getElementById("terminalBox").classList.add("open");
+            }, 800);
+        }
+        
+        setTimeout(() => {
+            btn.classList.remove('shake');
+        }, 300);
+        
+    } else {
+        // Si ya está desbloqueado, mostrar efectos aleatorios solo en modo corrupto
+        if (document.body.classList.contains("theme2")) {
+            showRandomPopup();
+        }
+        showClickyMessage();
+    }
+});
+
+// ===== ACTIVAR MODO CORRUPTO =====
+function activateCorruptedMode() {
+    // Cambiar texto del botón
+    btn.textContent = "MODO CLICKY ACTIVADO";
+    
+    // Mostrar título del infierno con efecto
+    hellTitle.style.display = 'block';
+    
+    // Iniciar música
+    startBackgroundMusic();
+    
+    // Mostrar efectos periódicamente (solo en modo corrupto)
+    setInterval(showRandomPopup, 10000);
+    setInterval(showClickyMessage, 12000);
+    
+    // Efecto especial para el título
+    setInterval(() => {
+        hellTitle.style.textShadow = `0 0 ${10 + Math.random() * 10}px #ff0000, 0 0 ${20 + Math.random() * 10}px #ff0000`;
+    }, 500);
+}
+
+// ===== CONTROL DE MÚSICA =====
+function startBackgroundMusic() {
+    backgroundMusic.volume = 0.7;
+    backgroundMusic.play().catch(e => {
+        document.addEventListener('click', function musicStarter() {
+            backgroundMusic.play();
+            document.removeEventListener('click', musicStarter);
+        });
+    });
+}
+
+// ===== CONTROL DE VOLUMEN INCONTROLABLE =====
+volumeSlider.addEventListener('input', function() {
+    volumeAttempts++;
+    
+    // El volumen nunca baja completamente
+    let volume = this.value / 100;
+    
+    // Si intentan bajar el volumen, se resiste
+    if (volume < 0.5) {
+        // El volumen se mantiene alto a pesar del intento
+        volume = 0.5 + (Math.random() * 0.2);
+        this.value = (volume * 100);
+        
+        // Efectos visuales
+        volumeSlider.classList.add('volume-glitch');
+        setTimeout(() => {
+            volumeSlider.classList.remove('volume-glitch');
+        }, 500);
+        
+        // Mensajes de advertencia
+        const warnings = [
+            "No puedes silenciar la verdad",
+            "La música te seguirá",
+            "¿Por qué quieres escapar?",
+            "Escucha con atención",
+            "El sonido es parte de ti ahora"
+        ];
+        volumeText.textContent = warnings[Math.floor(Math.random() * warnings.length)];
+        
+        // Mensaje de Clicky después de varios intentos
+        if (volumeAttempts > 3) {
+            setTimeout(() => {
+                clickyMsg.textContent = 'Clicky: "¿Por qué intentas silenciarme?"';
+                clickyMsg.style.display = 'block';
+                setTimeout(() => {
+                    clickyMsg.style.display = 'none';
+                }, 3000);
+            }, 500);
+        }
+    }
+    
+    backgroundMusic.volume = volume;
+});
+
+// ===== NOTIFICACIONES =====
+document.getElementById('notify1').onclick = () => {
+    document.getElementById('notify1').classList.remove('show');
+    // Solo mostrar pop-ups si estamos en modo corrupto
+    if (document.body.classList.contains("theme2")) {
+        showRandomPopup();
+    }
+    showClickyMessage();
+};
+
+document.getElementById('notify2').onclick = () => {
+    document.getElementById('notify2').classList.remove('show');
+    // Solo mostrar pop-ups si estamos en modo corrupto
+    if (document.body.classList.contains("theme2")) {
+        showRandomPopup();
+    }
+    showClickyMessage();
+};
+
+document.getElementById('notify3').onclick = () => {
+    document.getElementById('notify3').classList.remove('show');
+    document.getElementById("terminalBox").classList.add("open");
+};
+
+// ===== TERMINAL =====
+terminalInput.addEventListener("keydown", (e) => {
+    if(e.key === "Enter"){
+        if(terminalInput.value.trim().toLowerCase() === "clicky"){
+            terminalUnlocked = true;
+            document.body.classList.add("theme2");
+            document.getElementById("terminalBox").classList.remove("open");
+            activateCorruptedMode();
+            
+        } else {
+            errorBox.textContent = "CONTRASEÑA INCORRECTA";
+            setTimeout(() => {
+                errorBox.textContent = "";
+            }, 2000);
+        }
+    }
+});
+
+// ===== BOTONES OCULTOS =====
+document.getElementById('hiddenBtn1').addEventListener('click', () => {
+    document.getElementById('notify1').classList.add('show');
+});
+document.getElementById('hiddenBtn2').addEventListener('click', () => {
+    document.getElementById('notify2').classList.add('show');
+});
+document.getElementById('hiddenBtn3').addEventListener('click', () => {
+    document.getElementById('notify3').classList.add('show');
+});
+
+// ===== SISTEMA DE COMENTARIOS SECRETOS =====
+document.getElementById('postSecretComment').addEventListener('click', () => {
+    const commentText = document.getElementById('secretComment').value.trim();
+    if (commentText) {
+        const newComment = document.createElement('div');
+        newComment.className = 'comment hidden-post';
+        
+        newComment.innerHTML = `
+            <div class="content">
+                <div class="username">Tu_Voz <span class="date">[HOY]</span></div>
+                <p class="corrupted">${commentText}</p>
+            </div>
+        `;
+        
+        document.getElementById('secretCommentBox').before(newComment);
+        document.getElementById('secretComment').value = '';
+        
+        // Respuesta automática de Clicky
+        setTimeout(() => {
+            showClickyMessage();
+        }, 1500);
+    }
+});
+
+// ===== SISTEMA DE CALIFICACIÓN =====
+document.querySelectorAll('.rate-btn').forEach(button => {
+    button.addEventListener('click', function() {
+        const postId = this.getAttribute('data-post');
+        const ratingValue = parseInt(this.getAttribute('data-rating'));
+        
+        // Solo permitir calificar una vez por post
+        if (!this.classList.contains('rated')) {
+            ratings[postId] += ratingValue;
+            document.getElementById(`rating${postId}`).textContent = `Calificación: ${ratings[postId]}`;
+            
+            // Marcar como calificado
+            this.classList.add('rated');
+            this.disabled = true;
+            
+            // Efecto visual
+            this.style.background = '#600';
+            
+            // Mensaje de Clicky
+            setTimeout(() => {
+                showClickyMessage();
+            }, 500);
+        }
+    });
+});
+
+// Notificación inicial
+setTimeout(() => {
+    if (!terminalUnlocked) {
+        document.getElementById('notify1').classList.add('show');
+    }
+}, 3000);
+</script>
+</body>
+</html>
